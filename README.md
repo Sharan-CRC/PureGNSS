@@ -1,4 +1,4 @@
-<img width="1440" height="3120" alt="Screenshot_20261225_212311_PureAcoustic" src="https://github.com/user-attachments/assets/23938a78-eb29-476c-87b5-a7aafb74cf96" /><img width="1440" height="3120" alt="Screenshot_20261225_212307_PureAcoustic" src="https://github.com/user-attachments/assets/e5f487b6-62df-4d23-8a0d-9f150a26598e" /># PureGNSS
+# PureAcoustic
 
 The idea behind these projects—**PureGNSS**, **PureRF**, and **PureAcoustic**—comes from two things:
 
