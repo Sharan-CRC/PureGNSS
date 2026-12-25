@@ -10,6 +10,21 @@ To be clear, upwards of 90% of the programming for these applications was done b
 **PureGNSS** is an Android tool for GNSS monitoring. It includes several data readouts: an automatic GNSS/barometric altimeter, tracked satellites displayed in a skyplot along with the country of each satellite, a velocity readout, and a covered track display.
 
 ---
+## Tech Stack & Structure
+
+Language & UI: Kotlin, Jetpack Compose, Material 3
+
+Build System: Gradle Kotlin DSL (build.gradle.kts, settings.gradle.kts, libs.versions.toml)
+
+Architecture:
+
+data/ — models, sensor telemetry, altitude fusion logic, and track storage
+
+service/ — background tracking service
+
+ui/ — theme and individual readout panes
+
+Android Hardware APIs: Onboard GNSS/location receiver and barometric pressure sensor (no external servers or internet required for live telemetry)
 
 ## Install or Build
 
