@@ -9,6 +9,14 @@ To be clear, upwards of 90% of the programming for these applications was done b
 
 **PureGNSS** is an Android tool for GNSS monitoring. It includes several data readouts: an automatic GNSS/barometric altimeter, tracked satellites displayed in a skyplot along with the country of each satellite, a velocity readout, and a covered track display.
 
+
+
+<img width="1440" height="3120" alt="Screenshot_20261225_205144_PureGNSS" src="https://github.com/user-attachments/assets/9e4c1263-1439-42b5-98df-501562577a1b" />
+<img width="1440" height="3120" alt="Screenshot_20261225_205218_PureGNSS" src="https://github.com/user-attachments/assets/c2da5b47-e37d-4ad5-a452-83398463f6d8" />
+<img width="1440" height="3120" alt="Screenshot_20261225_205227_PureGNSS" src="https://github.com/user-attachments/assets/a78bc78e-a8c6-488c-9aaf-70010fadf561" />
+
+
+
 ---
 ## Tech Stack & Structure
 
