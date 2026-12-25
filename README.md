@@ -1,4 +1,4 @@
-# PureGNSS
+<img width="1440" height="3120" alt="Screenshot_20261225_212311_PureAcoustic" src="https://github.com/user-attachments/assets/23938a78-eb29-476c-87b5-a7aafb74cf96" /><img width="1440" height="3120" alt="Screenshot_20261225_212307_PureAcoustic" src="https://github.com/user-attachments/assets/e5f487b6-62df-4d23-8a0d-9f150a26598e" /># PureGNSS
 
 The idea behind these projects—**PureGNSS**, **PureRF**, and **PureAcoustic**—comes from two things:
 
@@ -7,13 +7,14 @@ The idea behind these projects—**PureGNSS**, **PureRF**, and **PureAcoustic**�
 
 To be clear, upwards of 90% of the programming for these applications was done by Gemini and Antigravity in Android Studio. I merely built the projects into APKs and made a few bug fixes here and there. I don't claim to know a whole lot about programming in Kotlin/JS, nor do I know much about signal processing (mainly used in PureAcoustic as a Fast Fourier Transform), but I know a good deal about Arduinos and computer hardware—and I am actively trying to learn so that one day I can build cool stuff like this on my own.
 
-**PureGNSS** is an Android tool for GNSS monitoring. It includes several data readouts: an automatic GNSS/barometric altimeter, tracked satellites displayed in a skyplot along with the country of each satellite, a velocity readout, and a covered track display.
+**PureAcoustic** is an audio spectrum analyser. It's main plot view can be adjusted according to the frequencies you want to analyse. It displays the primary frequency and decibel intensity as a separate data readouts. Currently, it supports audio frequencies of 20Hz - 24kHz. Tested to be accurate upto 22kHz. It is a useful tool for analysing environmental noise, machines etc. where in utilising the highly sensitive microphones of higher end phones, we can visualise audio signals that we may not even be able to hear.
+
+It also has support to change the input mic between different onboard microphones as well as support for external microphones. Additionally it has a waterfall spectrogram and a hold option.
 
 
-
-<img width="300" height="600" alt="Screenshot_20261225_205144_PureGNSS" src="https://github.com/user-attachments/assets/9e4c1263-1439-42b5-98df-501562577a1b" />
-<img width="300" height="600" alt="Screenshot_20261225_205218_PureGNSS" src="https://github.com/user-attachments/assets/c2da5b47-e37d-4ad5-a452-83398463f6d8" />
-<img width="300" height="600" alt="Screenshot_20261225_205227_PureGNSS" src="https://github.com/user-attachments/assets/a78bc78e-a8c6-488c-9aaf-70010fadf561" />
+<img width="300" height="600" alt="Screenshot_20261225_212307_PureAcoustic" src="https://github.com/user-attachments/assets/24b0ba75-3ccd-4740-a85b-d420a0e4e4dc" />
+<img width="300" height="600" alt="Screenshot_20261225_212311_PureAcoustic" src="https://github.com/user-attachments/assets/cd61eca4-e5db-4352-925f-a0b263647595" />
+<img width="300" height="600" alt="Screenshot_20261225_212311_PureAcoustic" src="https://github.com/user-attachments/assets/f5fc456e-7a69-413c-afbd-4a33c6284120" />
 
 
 
