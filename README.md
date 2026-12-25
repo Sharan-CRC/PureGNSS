@@ -7,6 +7,7 @@ The idea behind these projects—**PureGNSS**, **PureRF**, and **PureAcoustic**�
 
 To be clear, upwards of 90% of the programming for these applications was done by Gemini and Antigravity in Android Studio. I merely built the projects into APKs and made a few bug fixes here and there. I don't claim to know a whole lot about programming in Kotlin/JS, nor do I know much about signal processing (mainly used in PureAcoustic as a Fast Fourier Transform), but I know a good deal about Arduinos and computer hardware—and I am actively trying to learn so that one day I can build cool stuff like this on my own.
 
+----------------------------------------------------------------------------------------
 **PureGNSS** is an Android tool for GNSS monitoring. It includes several data readouts: an automatic GNSS/barometric altimeter, tracked satellites displayed in a skyplot along with the country of each satellite, a velocity readout, and a covered track display.
 
 
