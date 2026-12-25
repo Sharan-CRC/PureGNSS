@@ -12,7 +12,8 @@ To be clear, upwards of 90% of the programming for these applications was done b
 It also has support to change the input mic between different onboard microphones as well as support for external microphones. Additionally it has a waterfall spectrogram and a hold option.
 
 
-<img width="300" height="600" alt="Screenshot_20261225_212307_PureAcoustic" src="https://github.com/user-attachments/assets/24b0ba75-3ccd-4740-a85b-d420a0e4e4dc" />
+<img width="300" height="600" alt="Screenshot_20261225_212458_PureAcoustic" src="https://github.com/user-attachments/assets/df0b0a3a-3101-4d0e-a8ab-4bd0057e3154" />
+
 <img width="300" height="600" alt="Screenshot_20261225_212307_PureAcoustic" src="https://github.com/user-attachments/assets/81e1073e-51ab-41ab-b694-f708bc516b69" />
 
 <img width="300" height="600" alt="Screenshot_20261225_212311_PureAcoustic" src="https://github.com/user-attachments/assets/f5fc456e-7a69-413c-afbd-4a33c6284120" />
