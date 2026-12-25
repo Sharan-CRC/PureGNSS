@@ -1,25 +1,24 @@
 # PureGNSS
 
-Pure OLED black (`#000000`), 100% offline Android GPS/GNSS telemetry app built with Kotlin and Jetpack Compose. No internet permission is requested.
+The idea behind these projects—**PureGNSS**, **PureRF**, and **PureAcoustic**—comes from two things:
 
-## Features
-1. **Tandem Altimeter (Pane 1)**
-   - Fuses barometric pressure altitude (`Sensor.TYPE_PRESSURE`) with GNSS altitude (MSL when available via API 34+ or NMEA GGA, otherwise WGS84 ellipsoid).
-   - Displays active source (`FUSED · BARO + GPS`, `BARO · GPS HOLD`, `BAROMETER ONLY`, `GPS ONLY`) plus exact filter weights, vertical speed, QNH calibration, `SYNC GPS`, and full GNSS precision/position telemetry (lat/lon, PDOP/HDOP/VDOP, TTFF, UTC fix time, geoid separation, fix age).
-2. **GNSS Satellite Skyplot (Pane 2)**
-   - Real-time polar skyplot distinguishing **used-in-fix** (filled + halo) vs **in-view** (hollow outline) satellites.
-   - North-Up / Heading-Up toggle, constellation country mapping (GPS · USA, GLONASS · Russia, Galileo · EU, BeiDou · China, NavIC/IRNSS · India, QZSS · Japan, SBAS incl. GAGAN/WAAS/EGNOS/MSAS/BDSBAS/KASS/SDCM), filter pills, C/N0 bars, elevation/azimuth, carrier frequency/band, and ephemeris/almanac flags.
-3. **Velocity & Compass Heading (Pane 3)**
-   - GPS velocity readout with persistent `m/s` or `km/h` toggle, speed accuracy, trip distance, max/average moving speed, GPS track/bearing, and trip reset.
-   - Onboard compass heading displayed strictly in numeric degrees (no graphic), with `TRUE NORTH` / `MAGNETIC` toggle using `GeomagneticField` declination correction.
-4. **Persistent Battery Readout**
-   - Top-right battery percentage displayed on every pane, including charging indicator (`+`).
+1. My love for computing hardware, networking infrastructure, and sensors, along with a need for digital independence—i.e., to be smart and capable enough to operate and understand the ins and outs of computer systems without relying on the internet or AI.
+2. A desire to learn more about programming and signal processing, and to demonstrate how far we can push the boundaries of what people think their pocket computers are capable of.
 
-## How to Build the `.apk` in Android Studio
-1. Extract `PureGNSS-AndroidProject.zip`.
-2. Open **Android Studio** -> **Open** -> select the extracted `PureGNSS` folder.
-3. Wait for Gradle Sync to finish (it downloads Gradle 8.13 and dependencies automatically on first sync).
-   - If your Android Studio uses a newer AGP version and prompts to upgrade, you can either keep AGP 8.13.0 or follow Method B below (creating a fresh **Empty Activity** project and copying `app/src/main/`).
-4. In the top menu bar, go to **Build > Generate Bundle(s) / APK(s) > Generate APK(s)** (on older Android Studio versions: **Build > Build Bundle(s) / APK(s) > Build APK(s)**).
-5. When finished, click **locate** in the bottom-right notification popup to grab `app/build/outputs/apk/debug/app-debug.apk`.
-6. Transfer `app-debug.apk` to your Android phone and install it (enable *Install unknown apps* if prompted).
+To be clear, upwards of 90% of the programming for these applications was done by Gemini and Antigravity in Android Studio. I merely built the projects into APKs and made a few bug fixes here and there. I don't claim to know a whole lot about programming in Kotlin/JS, nor do I know much about signal processing (mainly used in PureAcoustic as a Fast Fourier Transform), but I know a good deal about Arduinos and computer hardware—and I am actively trying to learn so that one day I can build cool stuff like this on my own.
+
+**PureGNSS** is an Android tool for GNSS monitoring. It includes several data readouts: an automatic GNSS/barometric altimeter, tracked satellites displayed in a skyplot along with the country of each satellite, a velocity readout, and a covered track display.
+
+---
+
+## Install or Build
+
+### Option 1: Download the APK (Easiest)
+1. Go to the **Releases** section on the right side of this GitHub page.
+2. Download the latest `.apk` file onto your Android phone.
+3. Open the file to install it (you may need to allow **Install from unknown sources** for your browser or file manager).
+
+### Option 2: Build It Yourself
+1. Clone or download this repository:
+   ```bash
+   git clone [https://github.com/Sharan-CRC/PureGNSS.git](https://github.com/Sharan-CRC/PureGNSS.git)
