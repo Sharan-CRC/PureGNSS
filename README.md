@@ -13,7 +13,8 @@ It also has support to change the input mic between different onboard microphone
 
 
 <img width="300" height="600" alt="Screenshot_20261225_212307_PureAcoustic" src="https://github.com/user-attachments/assets/24b0ba75-3ccd-4740-a85b-d420a0e4e4dc" />
-<img width="300" height="600" alt="Screenshot_20261225_212311_PureAcoustic" src="https://github.com/user-attachments/assets/cd61eca4-e5db-4352-925f-a0b263647595" />
+<img width="300" height="600" alt="Screenshot_20261225_212307_PureAcoustic" src="https://github.com/user-attachments/assets/81e1073e-51ab-41ab-b694-f708bc516b69" />
+
 <img width="300" height="600" alt="Screenshot_20261225_212311_PureAcoustic" src="https://github.com/user-attachments/assets/f5fc456e-7a69-413c-afbd-4a33c6284120" />
 
 
